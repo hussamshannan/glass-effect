@@ -193,7 +193,7 @@ npm run demo      # builds, then serves the demo on http://localhost:4321
 
 ## Credits
 
-- The look comes from an After Effects tutorial and its preset. If you made it, open an issue, and your name goes here.
+- The original After Effects effect is by the editor [@iner.fly](https://www.instagram.com/iner.fly) on Instagram.
 - The web version is by [Hussam Shannan](https://hussam-shannan.dev).
 - The demo loads its font from Google Fonts.
 
