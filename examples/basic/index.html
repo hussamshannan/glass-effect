@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glass effect, the smallest version</title>
+<style>body { margin: 0; background: #0e0e0e; } #glass { display: block; width: 100%; height: 100vh; touch-action: pan-y; }</style>
+</head>
+<body>
+<canvas id="glass" role="img" aria-label="A star made of glass"></canvas>
+<script type="module">
+import { GlassShape, LOOKS } from '../../dist/index.js';
+const star = { path: 'M50 2C55 32 68 45 98 50C68 55 55 68 50 98C45 68 32 55 2 50C32 45 45 32 50 2Z', box: [2, 2, 96, 96] };
+new GlassShape(document.querySelector('#glass'), { shape: star, ...LOOKS.red }).play();
+</script>
+</body>
+</html>

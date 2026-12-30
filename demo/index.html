@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Glass effect demo</title>
+<meta name="description" content="Turns any shape into thick coloured glass, live in 3D. Drag to turn it, and try it with your own word or logo.">
+<meta property="og:title" content="Glass effect"><meta property="og:description" content="Turns any shape into thick coloured glass, live in 3D."><meta property="og:image" content="https://hussamshannan.github.io/glass-effect/demo/preview.webp"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css?v=c11affa7">
+<script type="importmap">{"imports":{"../dist/index.js":"../dist/index.js?v=7ff629c8","../dist/shaders.js":"../dist/shaders.js?v=45e7b61e","../dist/reference.js":"../dist/reference.js?v=035eed59","../dist/shape.js":"../dist/shape.js?v=5648aa36"}}</script>
+</head>
+<body>
+<canvas id="glass" role="img" aria-label="Petals, made of coloured glass"></canvas>
+<header>
+  <div><h1>Glass</h1><p id="hint">Drag to turn it</p></div>
+  <nav aria-label="Links"><button id="tweak" aria-expanded="false" aria-controls="panel">Tweak</button><a href="https://github.com/hussamshannan/glass-effect">Get the code</a><a href="https://hussam-shannan.dev">Portfolio</a></nav>
+</header>
+<section id="panel" hidden aria-label="Settings"></section>
+<div class="dock"><div class="shapes" id="shapes" role="group" aria-label="Shape"></div><div class="looks" id="looks" role="group" aria-label="Colour"></div></div>
+<p id="note" role="status"></p>
+<script type="module" src="demo.js?v=13601212"></script>
+</body>
+</html>

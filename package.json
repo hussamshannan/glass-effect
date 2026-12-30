@@ -1,0 +1,67 @@
+{
+  "name": "glass-effect",
+  "version": "0.1.0",
+  "description": "Turns any shape into thick coloured glass, live in 3D. A WebGL effect for logos, icons and words, with React and Next.js support.",
+  "license": "MIT",
+  "author": "Hussam Shannan (https://hussam-shannan.dev)",
+  "homepage": "https://hussamshannan.github.io/glass-effect/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hussamshannan/glass-effect.git"
+  },
+  "keywords": [
+    "webgl",
+    "glass",
+    "3d",
+    "logo",
+    "text-effect",
+    "logo-animation",
+    "shader",
+    "react",
+    "nextjs",
+    "animation"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "prompt.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node demo/version.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test",
+    "demo": "npm run build && node examples/serve.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}
